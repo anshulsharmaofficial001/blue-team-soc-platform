@@ -1,0 +1,12 @@
+title: Deception Honeypot Interaction Detected
+id: sigma-honeypot-001
+status: production
+description: Any interaction with the Cowrie deception honeypot indicates active reconnaissance or exploitation
+level: high
+mitre:
+  tactic: Discovery
+  technique: T1046
+detection:
+  selection:
+    source_type: cowrie
+  condition: selection

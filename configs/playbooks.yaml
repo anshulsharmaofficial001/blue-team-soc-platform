@@ -1,0 +1,33 @@
+playbooks:
+  - name: brute_force_containment
+    description: Automatically block source IP and open incident on high-confidence brute force or compromise
+    trigger:
+      min_risk_score: 75
+      mitre_techniques: ["T1110", "T1110.001"]
+    actions:
+      - block_ip
+      - create_incident
+      - capture_evidence
+      - notify_soc
+
+  - name: malware_payload_containment
+    description: Isolate host and preserve forensic evidence upon YARA/execution detection
+    trigger:
+      min_risk_score: 80
+      mitre_techniques: ["T1059", "T1059.001", "T1003", "T1505.003"]
+    actions:
+      - isolate_host
+      - block_ip
+      - create_incident
+      - capture_evidence
+      - notify_soc
+
+  - name: c2_and_honeypot_containment
+    description: Block C2 or honeypot scanner IPs immediately
+    trigger:
+      min_risk_score: 70
+      mitre_techniques: ["T1071", "T1046", "T1190"]
+    actions:
+      - block_ip
+      - create_incident
+      - notify_soc

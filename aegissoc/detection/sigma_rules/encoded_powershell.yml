@@ -1,0 +1,20 @@
+title: Suspicious Encoded PowerShell Execution
+id: sigma-1059-001
+status: production
+description: Detects obfuscated or encoded PowerShell commands commonly used for payload staging
+level: high
+mitre:
+  tactic: Execution
+  technique: T1059.001
+detection:
+  selection:
+    process_name|contains:
+      - powershell
+      - pwsh
+    command_line|contains:
+      - "-enc"
+      - "-EncodedCommand"
+      - "FromBase64String"
+      - "IEX"
+      - "Invoke-Expression"
+  condition: selection

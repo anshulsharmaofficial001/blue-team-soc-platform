@@ -1,0 +1,40 @@
+services:
+  aegissoc:
+    build: .
+    container_name: aegissoc-platform
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+      - ./reports:/app/reports
+      - ./evidence:/app/evidence
+      - cowrie-logs:/var/log/cowrie:ro
+      - suricata-logs:/var/log/suricata:ro
+    env_file:
+      - .env.example
+    restart: unless-stopped
+
+  cowrie:
+    image: cowrie/cowrie:latest
+    container_name: aegissoc-honeypot
+    ports:
+      - "2222:2222"
+    volumes:
+      - cowrie-logs:/cowrie/cowrie-git/var/log/cowrie
+    restart: unless-stopped
+
+  suricata:
+    image: jasonish/suricata:latest
+    container_name: aegissoc-suricata
+    network_mode: host
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+      - SYS_NICE
+    volumes:
+      - suricata-logs:/var/log/suricata
+    restart: unless-stopped
+
+volumes:
+  cowrie-logs:
+  suricata-logs:

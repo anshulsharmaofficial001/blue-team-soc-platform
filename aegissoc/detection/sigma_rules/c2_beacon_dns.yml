@@ -1,0 +1,16 @@
+title: Suspicious C2 Beacon or Known Malicious Domain
+id: sigma-1071-001
+status: production
+description: Detects Suricata C2 alerts or connections to known command-and-control domains
+level: high
+mitre:
+  tactic: Command and Control
+  technique: T1071
+detection:
+  selection:
+    event_action|contains:
+      - "C2"
+      - "Beacon"
+      - "Cobalt"
+      - "Meterpreter"
+  condition: selection
