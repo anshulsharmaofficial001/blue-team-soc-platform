@@ -77,3 +77,10 @@ pytest -v
 >   - Authored MITRE ATT&CK-mapped **Sigma** and **YARA** detection rules alongside a stateful correlation engine detecting brute-force compromise (`T1110.001`/`T1078`), credential dumping (`T1003`), and C2 beacons (`T1071`).
 >   - Integrated **CTI IOC enrichment** (AbuseIPDB/local feeds) and YAML-driven **SOAR playbooks** for automated IP blocking, host isolation, and **SHA-256 Chain-of-Custody** DFIR reporting, reducing simulated MTTR to under 3 seconds.
 >   - Built a live SOC Dashboard and 6-scenario **Purple Team attack simulator** with full `pytest` verification.
+
+
+---
+
+## Author
+**Anshul Sharma** — Penetration Tester · VAPT & SOC Analyst (Jaipur, India)  
+🌐 [Portfolio](https://anshulsharmaofficial001.github.io/) · 📄 [Resume](https://anshulsharmaofficial001.github.io/resume.html) · 💼 [LinkedIn](https://www.linkedin.com/in/anshulsharma-7461873a1) · 🛡️ [TryHackMe](https://tryhackme.com/p/anshulsharma5486) · 📸 [Instagram](https://www.instagram.com/itz_anshpandit_/)
