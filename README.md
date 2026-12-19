@@ -72,6 +72,15 @@ pytest -v
 
 ## 📄 Resume Bullet Points (Ready to Use)
 
+## 🔗 Official Project Links
+
+- [Anshul Sharma official portfolio](https://anshulsharmaofficial001.github.io/)
+- [Anshul Sharma profile](https://anshulsharmaofficial001.github.io/about-anshul-sharma.html)
+- [Cybersecurity articles](https://anshulsharmaofficial001.github.io/articles.html)
+- [Resume](https://anshulsharmaofficial001.github.io/resume.html)
+- [LinkedIn](https://www.linkedin.com/in/anshulsharma-7461873a1)
+- [TryHackMe](https://tryhackme.com/p/anshulsharma5486)
+
 > - **AegisSOC — Autonomous Blue Team SIEM & SOAR Platform** *(Python, FastAPI, Docker, Sigma, YARA, Suricata, Cowrie)*
 >   - Engineered an end-to-end Blue Team SOC pipeline normalizing multi-source telemetry (Sysmon, Suricata IDS, Cowrie Honeypot, Linux Auth, Web) into ECS-aligned events.
 >   - Authored MITRE ATT&CK-mapped **Sigma** and **YARA** detection rules alongside a stateful correlation engine detecting brute-force compromise (`T1110.001`/`T1078`), credential dumping (`T1003`), and C2 beacons (`T1071`).
