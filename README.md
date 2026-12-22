@@ -91,5 +91,5 @@ pytest -v
 ---
 
 ## Author
-**Anshul Sharma** — Penetration Tester · VAPT & SOC Analyst (Jaipur, India)  
-🌐 [Portfolio](https://anshulsharmaofficial001.github.io/) · 📄 [Resume](https://anshulsharmaofficial001.github.io/resume.html) · 💼 [LinkedIn](https://www.linkedin.com/in/anshulsharma-7461873a1) · 🛡️ [TryHackMe](https://tryhackme.com/p/anshulsharma5486) · 📸 [Instagram](https://www.instagram.com/itz_anshpandit_/)
+**Anshul Sharma** — Ethical Hacker · Penetration Tester · SOC Analyst | Jaipur, Rajasthan, India  
+🌐 [Portfolio](https://anshulsharmaofficial001.github.io/) · ✍️ [DEV.to](https://dev.to/anshulsharmaofficial) · 📄 [Resume](https://anshulsharmaofficial001.github.io/resume.html) · 💼 [LinkedIn](https://www.linkedin.com/in/anshulsharma-7461873a1) · 🛡️ [TryHackMe](https://tryhackme.com/p/anshulsharma5486) · 📸 [Instagram](https://www.instagram.com/itz_anshpandit_/)
